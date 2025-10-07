@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom small tweaks */
+:root{
+  --brand: #0B3954;
+  --accent: #005B41;
+}
+body { @apply bg-slate-50 text-slate-900; font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.container { max-width: 1100px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+.btn-primary { @apply bg-[var(--accent)] text-white font-semibold px-4 py-2 rounded-md shadow-md; }
+.btn-outline { @apply border border-[var(--brand)] text-[var(--brand)] px-3 py-2 rounded-md font-semibold; }
+.card { @apply bg-white rounded-xl shadow-md p-5; }
